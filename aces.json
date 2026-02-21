@@ -1,0 +1,348 @@
+{
+  "Subscription Manager": {
+    "conditions": [
+      {
+        "id": "on-verification-started",
+        "scriptName": "OnVerificationStarted",
+        "isTrigger": true,
+        "highlight": false,
+        "isDeprecated": false,
+        "params": []
+      },
+      {
+        "id": "on-verified",
+        "scriptName": "OnVerified",
+        "isTrigger": true,
+        "highlight": true,
+        "isDeprecated": false,
+        "params": [
+          {
+            "id": "productId",
+            "type": "string",
+            "initialValue": "\"sub_monthly\""
+          }
+        ]
+      },
+      {
+        "id": "on-verification-failed",
+        "scriptName": "OnVerificationFailed",
+        "isTrigger": true,
+        "highlight": true,
+        "isDeprecated": false,
+        "params": [
+          {
+            "id": "productId",
+            "type": "string",
+            "initialValue": "\"sub_monthly\""
+          }
+        ]
+      },
+      {
+        "id": "on-verify-error",
+        "scriptName": "OnVerifyError",
+        "isTrigger": true,
+        "highlight": false,
+        "isDeprecated": false,
+        "params": []
+      }
+    ],
+    "actions": [
+      {
+        "id": "get-subscription-status",
+        "scriptName": "GetSubscriptionStatus",
+        "highlight": true,
+        "isAsync": true,
+        "isDeprecated": false,
+        "params": [
+          {
+            "id": "token",
+            "type": "string",
+            "initialValue": "\"token-from-google-play\""
+          },
+          {
+            "id": "productId",
+            "type": "string",
+            "initialValue": "\"your_product_id\""
+          },
+          {
+            "id": "packageName",
+            "type": "string",
+            "initialValue": "\"com.your.package\""
+          },
+          {
+            "id": "interval",
+            "type": "number",
+            "initialValue": 0
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "id": "product-id",
+        "expressionName": "ProductId",
+        "highlight": false,
+        "isDeprecated": false,
+        "returnType": "any",
+        "params": []
+      },
+      {
+        "id": "expiry-time-millis",
+        "expressionName": "ExpiryTimeMillis",
+        "highlight": false,
+        "isDeprecated": false,
+        "returnType": "any",
+        "params": []
+      },
+      {
+        "id": "status",
+        "expressionName": "Status",
+        "highlight": false,
+        "isDeprecated": false,
+        "returnType": "any",
+        "params": []
+      },
+      {
+        "id": "expiry-date",
+        "expressionName": "ExpiryDate",
+        "highlight": false,
+        "isDeprecated": false,
+        "returnType": "any",
+        "params": []
+      },
+      {
+        "id": "payment-state",
+        "expressionName": "PaymentState",
+        "highlight": false,
+        "isDeprecated": false,
+        "returnType": "any",
+        "params": []
+      },
+      {
+        "id": "is-premium",
+        "expressionName": "IsPremium",
+        "highlight": true,
+        "isDeprecated": false,
+        "returnType": "any",
+        "params": []
+      }
+    ]
+  },
+  "Purchase": {
+    "conditions": [
+      {
+        "id": "on-approved",
+        "scriptName": "OnApproved",
+        "isTrigger": true,
+        "highlight": true,
+        "isDeprecated": false,
+        "params": [
+          {
+            "id": "productId",
+            "type": "string",
+            "initialValue": "\"sub_monthly\""
+          }
+        ]
+      },
+      {
+        "id": "on-store-ready",
+        "scriptName": "OnStoreReady",
+        "isTrigger": true,
+        "highlight": false,
+        "isDeprecated": false,
+        "params": []
+      },
+      {
+        "id": "on-purchase-cancelled",
+        "scriptName": "OnPurchaseCancelled",
+        "isTrigger": true,
+        "highlight": false,
+        "isDeprecated": false,
+        "params": []
+      },
+      {
+        "id": "on-product-owned",
+        "scriptName": "OnProductOwned",
+        "isTrigger": true,
+        "highlight": false,
+        "isDeprecated": false,
+        "params": [
+          {
+            "id": "productId",
+            "type": "string",
+            "initialValue": "\"sub_monthly\""
+          }
+        ]
+      },
+      {
+        "id": "on-store-error",
+        "scriptName": "OnStoreError",
+        "isTrigger": true,
+        "highlight": false,
+        "isDeprecated": false,
+        "params": []
+      }
+    ],
+    "actions": [
+      {
+        "id": "purchase-product",
+        "scriptName": "PurchaseProduct",
+        "highlight": false,
+        "isAsync": true,
+        "isDeprecated": false,
+        "params": [
+          {
+            "id": "productId",
+            "type": "string",
+            "initialValue": "\"your_product_id\""
+          }
+        ]
+      },
+      {
+        "id": "initialize-store",
+        "scriptName": "InitializeStore",
+        "highlight": true,
+        "isAsync": true,
+        "isDeprecated": false,
+        "params": [
+          {
+            "id": "productId",
+            "type": "string",
+            "initialValue": "\"your_product_id\""
+          },
+          {
+            "id": "packageName",
+            "type": "string",
+            "initialValue": "\"com.your.package\""
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "id": "approved-token",
+        "expressionName": "ApprovedToken",
+        "highlight": false,
+        "isDeprecated": false,
+        "returnType": "any",
+        "params": []
+      },
+      {
+        "id": "approved-transaction-id",
+        "expressionName": "ApprovedTransactionId",
+        "highlight": false,
+        "isDeprecated": false,
+        "returnType": "any",
+        "params": []
+      },
+      {
+        "id": "approved-purchase-date",
+        "expressionName": "ApprovedPurchaseDate",
+        "highlight": false,
+        "isDeprecated": false,
+        "returnType": "any",
+        "params": []
+      },
+      {
+        "id": "approved-raw-json",
+        "expressionName": "ApprovedRawJson",
+        "highlight": false,
+        "isDeprecated": false,
+        "returnType": "any",
+        "params": []
+      }
+    ]
+  },
+  "State": {
+    "conditions": [
+      {
+        "id": "is-premium",
+        "scriptName": "IsPremium",
+        "isTrigger": false,
+        "highlight": false,
+        "isDeprecated": false,
+        "params": [
+          {
+            "id": "productId",
+            "type": "string",
+            "initialValue": "\"sub_monthly\""
+          }
+        ]
+      },
+      {
+        "id": "is-product-owned",
+        "scriptName": "IsProductOwned",
+        "isTrigger": false,
+        "highlight": false,
+        "isDeprecated": false,
+        "params": [
+          {
+            "id": "productId",
+            "type": "string",
+            "initialValue": "\"sub_monthly\""
+          }
+        ]
+      },
+      {
+        "id": "is-store-ready",
+        "scriptName": "IsStoreReady",
+        "isTrigger": false,
+        "highlight": false,
+        "isDeprecated": false,
+        "params": []
+      },
+      {
+        "id": "is-verifying",
+        "scriptName": "IsVerifying",
+        "isTrigger": false,
+        "highlight": false,
+        "isDeprecated": false,
+        "params": []
+      }
+    ],
+    "actions": [],
+    "expressions": []
+  },
+  "error": {
+    "conditions": [],
+    "actions": [],
+    "expressions": [
+      {
+        "id": "error",
+        "expressionName": "Error",
+        "highlight": false,
+        "isDeprecated": false,
+        "returnType": "any",
+        "params": []
+      }
+    ]
+  },
+  "Debug": {
+    "conditions": [],
+    "actions": [],
+    "expressions": [
+      {
+        "id": "event-response",
+        "expressionName": "EventResponse",
+        "highlight": false,
+        "isDeprecated": false,
+        "returnType": "any",
+        "params": []
+      }
+    ]
+  },
+  "Subscription manager": {
+    "conditions": [],
+    "actions": [],
+    "expressions": [
+      {
+        "id": "status-string",
+        "expressionName": "StatusString",
+        "highlight": false,
+        "isDeprecated": false,
+        "returnType": "any",
+        "params": []
+      }
+    ]
+  }
+}

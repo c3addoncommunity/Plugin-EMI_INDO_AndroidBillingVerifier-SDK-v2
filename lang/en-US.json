@@ -1,0 +1,310 @@
+{
+  "languageTag": "en-US",
+  "fileDescription": "Strings for MyCustomPlugin.",
+  "text": {
+    "plugins": {
+      "emi_indo_androidbillingverifier": {
+        "name": "InAppSubscription",
+        "description": "Server-Side Verification of Google Play Subscriptions and In-App Products.",
+        "help-url": "https://www.construct.net",
+        "properties": {
+          "project-id": {
+            "name": "Project id",
+            "desc": "properties desc"
+          },
+          "private-key-id": {
+            "name": "Private key id",
+            "desc": "properties desc"
+          },
+          "private-key": {
+            "name": "Private key",
+            "desc": "properties desc"
+          },
+          "client-email": {
+            "name": "Client email",
+            "desc": "properties desc"
+          },
+          "client-id": {
+            "name": "Client id",
+            "desc": "properties desc"
+          },
+          "auth-uri": {
+            "name": "Auth uri",
+            "desc": "properties desc"
+          },
+          "token-uri": {
+            "name": "Token uri",
+            "desc": "properties desc"
+          },
+          "auth_provider-cert-url": {
+            "name": "Auth provider cert url",
+            "desc": "properties desc"
+          },
+          "client-cert-url": {
+            "name": "Client cert url",
+            "desc": "properties desc"
+          },
+          "universe-domain": {
+            "name": "Universe domain",
+            "desc": "properties desc"
+          },
+          "debug": {
+            "name": "Debug",
+            "desc": "properties desc"
+          },
+          "is-debug": {
+            "name": "Enable debug",
+            "desc": "properties desc"
+          }
+        },
+        "aceCategories": {
+          "Subscription Manager": "Subscription Manager",
+          "Purchase": "Purchase",
+          "State": "State",
+          "error": "error",
+          "Debug": "Debug",
+          "Subscription manager": "Subscription manager"
+        },
+        "conditions": {
+          "on-verified": {
+            "list-name": "On verified",
+            "display-text": "On verified: [b]{0}[/b]",
+            "description": "(Most Important) When server verification is successful, the developer will provide premium items/features.",
+            "params": {
+              "productId": {
+                "name": "Product Id",
+                "desc": "The SKU ID of the subscription (e.g., 'sub_monthly')."
+              }
+            }
+          },
+          "on-verification-failed": {
+            "list-name": "On verification failed",
+            "display-text": "On verification: [b]{0}[/b] failed",
+            "description": "When the token is invalid or the subscription has expired.",
+            "params": {
+              "productId": {
+                "name": "Product Id",
+                "desc": "The SKU ID of the subscription (e.g., 'sub_monthly')."
+              }
+            }
+          },
+          "on-purchase-cancelled": {
+            "list-name": "On purchase cancelled",
+            "display-text": "On purchase cancelled",
+            "description": "If the user closes the payment popup without purchasing.",
+            "params": {}
+          },
+          "on-product-owned": {
+            "list-name": "On product owned",
+            "display-text": "On product: [b]{0}[/b] owned",
+            "description": "Triggered when the system detects that the user already owns this product.",
+            "params": {
+              "productId": {
+                "name": "Product Id",
+                "desc": "The SKU ID of the subscription (e.g., 'sub_monthly')."
+              }
+            }
+          },
+          "on-verify-error": {
+            "list-name": "On verify error",
+            "display-text": "On verify error",
+            "description": "If there is a network problem or the Service Account is incorrect.",
+            "params": {}
+          },
+          "on-verification-started": {
+            "list-name": "On verification started",
+            "display-text": "On verification started",
+            "description": "On verification started",
+            "params": {}
+          },
+          "on-approved": {
+            "list-name": "On approved",
+            "display-text": "On: [b]{0}[/b] approved",
+            "description": "When Google Play payment is successful (before verification starts).",
+            "params": {
+              "productId": {
+                "name": "Product Id",
+                "desc": "The SKU ID of the subscription (e.g., 'sub_monthly')."
+              }
+            }
+          },
+          "on-store-ready": {
+            "list-name": "On store ready",
+            "display-text": "On store ready",
+            "description": "When the Google billing system is ready to use (to activate the buy button).",
+            "params": {}
+          },
+          "ispremium": {
+            "list-name": "Ispremium",
+            "display-text": "On product: [b]{0}[/b] owned",
+            "description": "Triggered when the system detects that the user already owns this product.",
+            "params": {
+              "productId": {
+                "name": "Product Id",
+                "desc": "The SKU ID of the subscription (e.g., 'sub_monthly')."
+              }
+            }
+          },
+          "is-premium": {
+            "list-name": "Is Premium",
+            "display-text": "Is {0} Premium active",
+            "description": "Check whether a specific product or premium status in general is active.",
+            "params": {
+              "productId": {
+                "name": "Product Id",
+                "desc": "Enter product ID or leave blank to check general premium status."
+              }
+            }
+          },
+          "is-product-owned": {
+            "list-name": "Is Product Owned",
+            "display-text": "Is {0} Owned",
+            "description": "Check whether a user owns a specific product based on Play Store data.",
+            "params": {
+              "productId": {
+                "name": "Product Id",
+                "desc": "ID of the product whose ownership status you want to check."
+              }
+            }
+          },
+          "is-store-ready": {
+            "list-name": "Is Store Ready",
+            "display-text": "Is Store Ready",
+            "description": "Check that the Google Play billing system is initialized and ready to use.",
+            "params": {}
+          },
+          "is-verifying": {
+            "list-name": "Is Verifying",
+            "display-text": "Is Verifying",
+            "description": "Check if the plugin is currently waiting for a verification response from Google servers.",
+            "params": {}
+          },
+          "on-store-error": {
+            "list-name": "On store error",
+            "display-text": "On store error",
+            "description": "Get the last error message from the billing system.",
+            "params": {}
+          }
+        },
+        "actions": {
+          "get-subscription-status": {
+            "list-name": "Get subscription status",
+            "display-text": "Get subscription status: [b]{0}[/b], [b]{1}[/b], [b]{2}[/b], [b]{3}[/b] Minute",
+            "description": "Verifies the status of an auto-renewing subscription.",
+            "params": {
+              "token": {
+                "name": "Purchase token",
+                "desc": "The token provided by Google Play after purchase."
+              },
+              "productId": {
+                "name": "Subscription Id",
+                "desc": "The SKU ID of the subscription (e.g., 'sub_monthly')."
+              },
+              "packageName": {
+                "name": "Package name",
+                "desc": "The package name of the app (e.g., 'com.example.app')."
+              },
+              "interval": {
+                "name": "Check Interval (Minutes)",
+                "desc": "How many minutes between checks (0 = No Limit, 1440 = 24 Hours)."
+              }
+            }
+          },
+          "purchase-product": {
+            "list-name": "Purchase product",
+            "display-text": "Purchase product: [b]{0}[/b]",
+            "description": "This function is called when the user clicks the Buy button in your game.",
+            "params": {
+              "productId": {
+                "name": "Product id",
+                "desc": "The SKU ID of the subscription (e.g., 'sub_monthly')."
+              }
+            }
+          },
+          "initialize-store": {
+            "list-name": "Initialize store",
+            "display-text": "Initialize store: id [b]{0}[/b], pkg [b]{1}[/b]",
+            "description": "This function should be called at Start of Layout in Construct 3 so that the system is ready to listen before the buy button is clicked.",
+            "params": {
+              "productId": {
+                "name": "Product Id",
+                "desc": "The SKU ID of the subscription (e.g., for example: 'sub_weekly, sub_monthly, sub_yearly')."
+              },
+              "packageName": {
+                "name": "Package name",
+                "desc": "The package name of the app (e.g., 'com.example.app')."
+              }
+            }
+          }
+        },
+        "expressions": {
+          "status": {
+            "description": "Returns the verification status (1 for success, 0 for fail).",
+            "translated-name": "Status",
+            "params": {}
+          },
+          "is-premium": {
+            "description": "Returns 1 if the user has an active premium subscription.",
+            "translated-name": "IsPremium",
+            "params": {}
+          },
+          "expiry-time-millis": {
+            "description": "Returns the expiration time in milliseconds (Unix Timestamp).",
+            "translated-name": "ExpiryTimeMillis",
+            "params": {}
+          },
+          "payment-state": {
+            "description": "Returns the payment state (0: Pending, 1: Received, 2: Free Trial).",
+            "translated-name": "PaymentState",
+            "params": {}
+          },
+          "product-id": {
+            "description": "Returns the ID of the product being verified.",
+            "translated-name": "ProductId",
+            "params": {}
+          },
+          "expiry-date": {
+            "description": "Returns the human-readable expiration date and time.",
+            "translated-name": "ExpiryDate",
+            "params": {}
+          },
+          "approved-token": {
+            "description": "The token provided by Google Play.",
+            "translated-name": "ApprovedToken",
+            "params": {}
+          },
+          "error": {
+            "description": "Error",
+            "translated-name": "Error",
+            "params": {}
+          },
+          "event-response": {
+            "description": "Event response",
+            "translated-name": "Event response",
+            "params": {}
+          },
+          "approved-transaction-id": {
+            "description": "Get the Order ID of the recently approved transaction.",
+            "translated-name": "ApprovedTransactionID",
+            "params": {}
+          },
+          "approved-purchase-date": {
+            "description": "Gets the timestamp of the purchase time (in ms).",
+            "translated-name": "ApprovedPurchaseDate",
+            "params": {}
+          },
+          "approved-raw-json": {
+            "description": "Get all transaction data in JSON string format to store in Database.",
+            "translated-name": "ApprovedRawJSON",
+            "params": {}
+          },
+          "status-string": {
+            "description": "Returns the text 'ACTIVE' or 'EXPIRED' based on the verification result.",
+            "translated-name": "StatusString",
+            "params": {}
+          }
+        }
+      }
+    }
+  }
+}
